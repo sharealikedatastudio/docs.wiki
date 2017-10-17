@@ -1,1 +1,1 @@
-* Bylaws
+* [Bylaws](https://github.com/sharealikedatastudio/docs/wiki/Bylaws-of-ShareAlike-Data-Studio)
