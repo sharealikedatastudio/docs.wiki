@@ -1,6 +1,6 @@
 ## Article I. Name
 					
-The name of this Corporation is ShareAlike Systems. It may do business as ShareAlike.
+The name of this Corporation is ShareAlike Data Studio. It may do business as ShareAlike.
 					
 ## Article II. Principal Office
 					
