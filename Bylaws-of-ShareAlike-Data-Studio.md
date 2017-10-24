@@ -27,13 +27,13 @@ its Board of Directors.
 					
 **Section 3. Qualification.** Membership on the Board of Directors shall be open to all persons with a demonstrated commitment to keeping data in the public domain and will not be restricted on the basis of race, color, religion, age, national origin, gender, or sexual orientation.
 					
-**Section 4. Nomination and Election.** The Board of Directors is responsible for selecting candidates for the Board of Directors.
+**Section 4. Nomination and Election.** The Board of Directors is responsible for selecting candidates for the Board of Directors. If a candidate is approved as a new director by a majority of the directors in office, they have been elected to the Board.
 					
-**Section 5. Terms.** The term of office of each director shall be one, two, or three years. Directors may be elected to successive terms of office. 
+**Section 5. Terms.** The term of office of each director shall be one year, or until their successor is elected. Directors may be elected to successive terms of office.
+
+**Section 6. Removal.** Any director may be removed, with or without cause, by a vote of two-thirds of the directors then in office.  A director may voluntarily resign at any time.
 					
-**Section 6. Removal.** Any director may be removed, with or without cause, by a vote of two-thirds of the directors then in office.
-					
-**Section 7. Vacancies.** Vacancies on the Board of Directors shall be filled by an affirmative vote of a majority of the directors then in office at a regular or special meeting called for that purpose. 
++**Section 7. Vacancies.** Vacancies on the Board of Directors can be filled by an affirmative vote of a majority of the directors then in office at a regular or special meeting called for that purpose.
 					
 **Section 8. Quorum and Action.** At any meeting of the Board of Directors a majority of the directors then in office shall constitute a quorum. If a quorum is present, action is taken by a majority vote of the directors present, except as otherwise provided by these bylaws. Where the law or these bylaws requires a majority vote of the directors in office, such action is taken by that majority as required.
 					
@@ -41,7 +41,7 @@ its Board of Directors.
 
 **Section 10. Advisory Board.** An Advisory Board, consisting of industry experts and others explicitly invited by the President, may attend meetings of the board of directors. However, they shall have no voting power. 
 			
-**Section 11. Regular Meetings.** Regular meetings of the Board of Directors shall be held at a time and place as shall be determined by the Board of Directors. No other notice of the date, time, place, or purpose of these meetings is required.
+**Section 11. Regular Meetings.** Regular meetings of the Board of Directors shall be held at a time and place as shall be determined by the Board of Directors, with at least 48 hours' notice. No other notice of the date, time, place, or purpose of these meetings is required.
 					
 **Section 12. Special Meetings.** Special meetings of the Board may be called by the President of the Board or by written notice filed with the Secretary of the Board by one-third (1/3) of the directors then in office. Notice of special meetings of the Board of Directors shall be delivered to each director personally by telephone or by mail or by electronic mail or by fax not less than two (2) business days prior to said special meeting.
 					
@@ -67,7 +67,7 @@ its Board of Directors.
 					
 **Section 7. President.** The President of the Board of Directors shall oversee the governance of the corporation; shall preside at all meetings of the Board of Directors; shall coordinate the Board's employment, supervision, evaluation, and termination of the Executive Director; shall recommend to the full Board for final approval the annual compensation of the Executive Director; shall counsel and advise the Executive Director; and shall see that all orders and resolutions of the Board of Directors are carried into effect. The President shall have any other powers and duties as may be prescribed from time to time by the Board of Directors. 
 					
-**Section 8. Vice- President.** In the absence of the President or in the event of her/his inability or refusal to act, the Vice-President shall perform the duties of the President, and when so acting, shall have all the powers of the President. The Vice-President shall perform such other duties as from time to time may be assigned by the President or by the Board of Directors.
+**Section 8. Vice-President.** In the absence of the President or in the event of her/his inability or refusal to act, the Vice-President shall perform the duties of the President, and when so acting, shall have all the powers of the President. The Vice-President shall perform such other duties as from time to time may be assigned by the President or by the Board of Directors.
 					
 **Section 9. Secretary.** The Secretary of the Board of Directors shall have overall responsibility for all record keeping of the Board. Under the direction and supervision of the President of the Board of Directors, the Secretary shall perform, or cause to be performed, the following duties: 
 
@@ -95,7 +95,7 @@ The Executive Director shall be the chief executive officer of the Corporation a
 					
 ## Article VIII. Non-Discrimination Policy
 					
-It shall be the operational policy of this Corporation not to discriminate against any person on the basis of race, color, sex, sexual orientation, religion, creed, marital status, national origin, disability, or political belief. This policy includes, but is not exclusive of, hiring, firing, layoffs, promotions, wages, training, disciplinary action or any other terms, privileges, conditions, or benefits or employment, as well as non-discrimination in the providing of any services offered by this Corporation.		
+It shall be the operational policy of this Corporation not to discriminate for or against any person on the basis of race, color, sex, sexual orientation, religion, creed, marital status, national origin, disability, or political belief. This policy includes, but is not exclusive of, hiring, firing, layoffs, promotions, wages, training, board service, disciplinary action or any other terms, privileges, conditions, or benefits or employment, as well as non-discrimination in the providing of any services offered by this Corporation.		
 					
 ## Article IX. Corporate Indemnity
 					
@@ -113,4 +113,4 @@ These Bylaws may be amended or repealed, and new Bylaws adopted, by the Board of
 
 ## Ratification
 
-[insert necessary signatures here; to be provided upon confirmation of board.]	
+[insert necessary signatures here; to be provided upon confirmation of board.]
