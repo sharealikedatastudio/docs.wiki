@@ -104,13 +104,7 @@ This Corporation will indemnify to the fullest extent not prohibited by law any 
 ## Article X. Amendment of Bylaws
 					
 These Bylaws may be amended or repealed, and new Bylaws adopted, by the Board of Directors by an affirmative vote of two-thirds of directors present, if a quorum is present. Prior to the adoption of the amendment, each Director shall be given at least ten days notice of the date, time, and place of the meeting at which the proposed amendment is to be considered, and the notice shall state that one of the purposes of the meeting is to consider a proposed amendment to the Bylaws and shall contain a copy of the proposed amendment.
-
-> Note // Sept. 27, 2017 // the below to be completed upon official creation of the initial Board.
 					
 * Original Bylaws adopted by the Board: [Date]
-* Original Bylaws previously amended by the Board of Directors: [Date]
-* These Bylaws adopted as amended: [Date]
-
-## Ratification
-
-[insert necessary signatures here; to be provided upon confirmation of board.]
+* Original Bylaws previously amended by the Board of Directors: n/a
+* These Bylaws adopted as amended: n/a
